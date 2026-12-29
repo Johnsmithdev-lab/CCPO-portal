@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b1730">
+<meta name="description" content="Professional personal portfolio showcasing skills, values, projects, and career goals.">
+<title>Professional Portfolio | CCPO Portal Demo</title>
+<style>
+:root{--navy:#0b1730;--navy2:#132747;--gold:#d7b56d;--ink:#18243a;--muted:#637087;--paper:#f5f7fb;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
+header{background:linear-gradient(120deg,var(--navy),var(--navy2));color:white;position:relative;overflow:hidden}
+header:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #ffffff20;border-radius:50%;right:-150px;top:-160px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff05}
+nav{max-width:1100px;margin:auto;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:18px;position:relative;z-index:1}
+.brand{font-weight:800;letter-spacing:.12em;color:var(--gold);font-size:.9rem}nav a{color:#e8edf5;text-decoration:none;font-size:.88rem;margin-left:20px}
+.hero{max-width:1100px;margin:auto;padding:78px 24px 92px;position:relative;z-index:1}
+.eyebrow{color:var(--gold);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.08;max-width:760px;margin:18px 0}
+.hero p{max-width:650px;color:#d5deeb;font-size:1.1rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:12px 20px;border-radius:7px;text-decoration:none;font-weight:700}
+.primary{background:var(--gold);color:var(--navy)}.secondary{border:1px solid #ffffff55;color:white}
+main{max-width:1100px;margin:auto;padding:58px 24px}
+section{margin:0 0 64px}.section-head{margin-bottom:25px}.section-head .eyebrow{color:#8b6c2e}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin:7px 0;color:var(--navy)}
+.intro{color:var(--muted);max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;border:1px solid #e4e9f1;border-radius:12px;padding:24px;box-shadow:0 8px 28px #0b173008}
+.card h3{margin:0 0 8px;color:var(--navy)}.card p{margin:0;color:var(--muted)}
+.icon{width:40px;height:40px;border-radius:10px;background:#f3ead7;color:#806126;display:grid;place-items:center;font-weight:800;margin-bottom:17px}
+.two-col{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}
+.panel{background:white;border-radius:12px;padding:28px;border:1px solid #e4e9f1}
+ul.clean{padding-left:20px;color:var(--muted)}ul.clean li{margin:9px 0}
+.project{border-left:3px solid var(--gold);padding-left:18px;margin:20px 0}
+.project small{color:#8b6c2e;text-transform:uppercase;letter-spacing:.1em;font-weight:700}
+.cta{background:var(--navy);color:white;padding:38px;border-radius:14px}.cta h2{color:white}.cta p{color:#d5deeb}
+footer{text-align:center;padding:26px;color:#7a8699;font-size:.82rem}
+.note{font-size:.8rem;color:#8490a2;margin-top:24px}
+@media(max-width:760px){nav{align-items:flex-start;flex-direction:column}nav a{margin:0 14px 0 0}.hero{padding:56px 24px 68px}.grid,.two-col{grid-template-columns:1fr}main{padding-top:42px}}
+</style>
+</head>
+<body>
+<header>
+<nav><div class="brand">PERSONAL PORTFOLIO</div><div><a href="#about">About</a><a href="#strengths">Strengths</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+<div class="hero">
+<div class="eyebrow">Professional profile • Interview showcase</div>
+<h1>Committed to service.<br>Focused on growth.</h1>
+<p>A personal portfolio presenting my professional values, transferable skills, learning mindset, and career aspirations—with a commitment to integrity, responsibility, and continuous improvement.</p>
+<div class="actions"><a class="btn primary" href="#about">Explore my profile</a><a class="btn secondary" href="#contact">Connect with me</a></div>
+</div>
+</header>
+<main>
+<section id="about">
+<div class="section-head"><div class="eyebrow">01 / About</div><h2>A profile built on purpose and professionalism</h2><p class="intro">I am a motivated candidate focused on developing practical skills, communicating respectfully, and contributing through reliable, disciplined work. I value learning, teamwork, accountability, and serving people with dignity.</p></div>
+<div class="two-col"><div class="panel"><h3>Career objective</h3><p class="intro">To pursue an opportunity where I can apply my strengths, learn from experienced professionals, and contribute with honesty, consistency, and a service-oriented mindset.</p></div><div class="panel"><h3>Core values</h3><ul class="clean"><li>Integrity and accountability</li><li>Respectful public communication</li><li>Discipline and punctuality</li><li>Teamwork and continuous learning</li></ul></div></div>
+</section>
+<section id="strengths"><div class="section-head"><div class="eyebrow">02 / Strengths</div><h2>Skills I aim to bring to the team</h2><p class="intro">A concise overview of professional qualities. Add examples and verified experience to make each strength more compelling.</p></div>
+<div class="grid"><div class="card"><div class="icon">01</div><h3>Communication</h3><p>Clear, respectful communication and an effort to listen carefully before responding.</p></div><div class="card"><div class="icon">02</div><h3>Responsibility</h3><p>Taking ownership of assigned work, following instructions, and keeping commitments.</p></div><div class="card"><div class="icon">03</div><h3>Learning mindset</h3><p>Willingness to learn new processes, accept feedback, and improve through practice.</p></div><div class="card"><div class="icon">04</div><h3>Teamwork</h3><p>Working constructively with others while respecting roles and shared objectives.</p></div><div class="card"><div class="icon">05</div><h3>Problem solving</h3><p>Approaching challenges calmly, thinking practically, and asking for guidance when needed.</p></div><div class="card"><div class="icon">06</div><h3>Digital readiness</h3><p>Building confidence with digital tools, documentation, and organized information.</p></div></div>
+</section>
+<section id="projects"><div class="section-head"><div class="eyebrow">03 / Projects & learning</div><h2>Work that demonstrates initiative</h2><p class="intro">Use this section to feature real work, certificates, volunteering, coursework, or personal projects. No credentials or achievements are claimed here unless you add and verify them.</p></div>
+<div class="panel"><div class="project"><small>Personal digital project</small><h3>Professional Portfolio Website</h3><p class="intro">Created a responsive web portfolio to organize a personal profile, career goals, and skills in a clear, accessible format.</p></div><div class="project"><small>Future addition</small><h3>Relevant training / certificate</h3><p class="intro">Add the name of a completed course or certificate, issuing organization, and completion date after verification.</p></div><div class="project"><small>Future addition</small><h3>Volunteer work / practical experience</h3><p class="intro">Describe a real activity, your role, and the outcome in two or three concise sentences.</p></div></div>
+</section>
+<section id="contact"><div class="cta"><div class="eyebrow">04 / Contact</div><h2>Thank you for reviewing my portfolio.</h2><p>I welcome the opportunity to discuss my skills, goals, and suitability for a role in more detail.</p><p><strong>Email:</strong> Add your professional email<br><strong>Location:</strong> Lahore, Punjab, Pakistan (edit if needed)<br><strong>GitHub:</strong> <a style="color:var(--gold)" href="https://github.com/Johnsmithdev-lab">github.com/Johnsmithdev-lab</a></p></div>
+<p class="note">This is an independent personal portfolio and interview showcase. It is not an official website, recruitment portal, identity verification system, or endorsement of Punjab Police / CCPO Lahore.</p>
+</section>
+</main>
+<footer>Personal Portfolio • Designed for clarity, professionalism, and continuous growth</footer>
+</body>
+</html>
