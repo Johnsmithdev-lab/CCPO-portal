@@ -50,6 +50,19 @@ footer{text-align:center;padding:26px;color:#7a8699;font-size:.82rem}
 </div>
 </header>
 <main>
+<section id="candidate-login">
+<div class="section-head"><div class="eyebrow">Candidate portal demo</div><h2>Candidate Login</h2><p class="intro">This is a fictional front-end demonstration only. Never enter a real CNIC or date of birth here. It does not verify identity or connect to police records.</p></div>
+<div class="panel" style="max-width:560px;margin:auto">
+<form id="demoLogin">
+<label for="demoUser" style="display:block;font-weight:700;margin-bottom:6px">Demo Candidate ID (CNIC-style)</label>
+<input id="demoUser" autocomplete="off" placeholder="00000-0000000-0" required style="width:100%;padding:13px;border:1px solid #cbd4e2;border-radius:7px;margin-bottom:16px">
+<label for="demoPass" style="display:block;font-weight:700;margin-bottom:6px">Demo password (DDMMYYYY)</label>
+<input id="demoPass" type="password" inputmode="numeric" autocomplete="off" placeholder="Enter demo date format" required style="width:100%;padding:13px;border:1px solid #cbd4e2;border-radius:7px;margin-bottom:18px">
+<button class="btn primary" type="submit" style="border:0;cursor:pointer">Sign in to demo</button>
+<p id="loginMessage" role="status" aria-live="polite" style="margin-top:16px"></p>
+<p class="note">Demo-only sample credentials: ID <code>00000-0000000-0</code> · Password <code>01011990</code>. These are fictional. This public demo is not secure authentication.</p>
+</form></div>
+</section>
 <section id="about">
 <div class="section-head"><div class="eyebrow">01 / About</div><h2>A profile built on purpose and professionalism</h2><p class="intro">I am a motivated candidate focused on developing practical skills, communicating respectfully, and contributing through reliable, disciplined work. I value learning, teamwork, accountability, and serving people with dignity.</p></div>
 <div class="two-col"><div class="panel"><h3>Career objective</h3><p class="intro">To pursue an opportunity where I can apply my strengths, learn from experienced professionals, and contribute with honesty, consistency, and a service-oriented mindset.</p></div><div class="panel"><h3>Core values</h3><ul class="clean"><li>Integrity and accountability</li><li>Respectful public communication</li><li>Discipline and punctuality</li><li>Teamwork and continuous learning</li></ul></div></div>
@@ -65,5 +78,20 @@ footer{text-align:center;padding:26px;color:#7a8699;font-size:.82rem}
 </section>
 </main>
 <footer>Personal Portfolio • Designed for clarity, professionalism, and continuous growth</footer>
+<script>
+document.getElementById('demoLogin').addEventListener('submit',function(event){
+ event.preventDefault();
+ const id=document.getElementById('demoUser').value.trim();
+ const pass=document.getElementById('demoPass').value.trim();
+ const msg=document.getElementById('loginMessage');
+ if(id==='00000-0000000-0' && pass==='01011990'){
+  msg.textContent='Demo login successful. Welcome to the sample candidate dashboard.';
+  msg.style.color='#187443';
+ }else{
+  msg.textContent='Login error: demo ID or password does not match. Please use the fictional sample credentials shown below.';
+  msg.style.color='#b42318';
+ }
+});
+</script>
 </body>
 </html>
